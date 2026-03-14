@@ -1,0 +1,70 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+background-color:hsl(47, 88%, 63%);
+font-family:'Figtree', sans-serif;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.card{
+width:340px;
+background:hsl(0, 0%, 100%);
+border-radius:15px;
+border:1px solid hsl(0, 0%, 7%);
+box-shadow:8px 8px 0 0 rgb(0, 0, 0);
+overflow:hidden;
+padding:20px;
+}
+
+.card-img{
+width:100%;
+border-radius:10px;
+margin-bottom:20px;
+}
+
+.lear{
+background:hsl(47, 88%, 63%);
+padding:6px 12px;
+font-weight:800;
+font-size:14px;
+border-radius:4px;
+display:inline-block;
+margin-bottom:10px;
+}
+
+.date{
+font-size:14px;
+margin-bottom:10px;
+}
+
+h2{
+font-weight:800;
+margin-bottom:10px;
+}
+
+.descripcion{
+font-size:16px;
+color:hsl(0, 0%, 42%);
+margin-bottom:20px;
+}
+
+.autor{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.autor img{
+width:35px;
+}
+
+.autor span{
+font-weight:800;
+}

@@ -1,0 +1,83 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+background-color:hsl(30, 38%, 92%);
+font-family:'Montserrat', sans-serif;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.card{
+width:375px;
+background:white;
+border-radius:12px;
+overflow:hidden;
+}
+
+.card img{
+width:100%;
+display:block;
+}
+
+.content{
+padding:24px;
+}
+
+.categoria{
+letter-spacing:5px;
+font-size:12px;
+color:hsl(228, 12%, 48%);
+margin-bottom:15px;
+}
+
+.title{
+font-family:'Fraunces', serif;
+font-size:28px;
+margin-bottom:15px;
+}
+
+.description{
+font-size:14px;
+color:hsl(228, 12%, 48%);
+line-height:1.6;
+margin-bottom:20px;
+}
+
+.precio{
+display:flex;
+align-items:center;
+gap:15px;
+margin-bottom:20px;
+}
+
+.nuevo-precio{
+font-family:'Fraunces', serif;
+font-size:28px;
+color:hsl(158, 36%, 37%);
+}
+
+.viejo-precio{
+text-decoration:line-through;
+color:hsl(228, 12%, 48%);
+}
+
+.btn{
+width:100%;
+padding:14px;
+border:none;
+border-radius:8px;
+background-color:hsl(158, 36%, 37%);
+color:white;
+font-weight:700;
+cursor:pointer;
+}
+
+.btn:hover{
+background-color:hsl(158, 36%, 25%);
+}
